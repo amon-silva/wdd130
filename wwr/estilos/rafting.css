@@ -1,11 +1,11 @@
 :root {
-    --cor-primaria: #00030000;
+    --cor-primaria: #000;
 
     --cor-secundaria: #1c502d;
 
     --cor-destaque1: #2c3e2c;
 
-    --cor-destaque2: #219c46;
+    --cor-destaque2: #42cd6c;
 
     --fonte-titulo: "Times New Roman", Times, Arial;
 
@@ -25,10 +25,20 @@ body {
 }
 
 header {
+    display: grid;
+    grid-template-columns: 100px 600px;
+    justify-content: center;
+    align-items: center;
     width: 100%;
-    padding: 28px 8%;
+    padding: 1rem;
     position: sticky;
     top: 0;
+    z-index: 1;
+    background-color: green;
+}
+
+header img {
+    width: 100px;
 }
 
 #nav_list {
@@ -40,7 +50,7 @@ header {
 main,
 footer {
     width: 840px;
-    margin: 0;
+    margin: 0 auto;
 }
 
 h1,
@@ -58,8 +68,17 @@ article {
     padding: 8px;
 }
 
+.redes-sociais {
+    display: flex;
+    gap: 1rem;
+}
+
 .redes-sociais a {
     text-decoration: none;
+}
+
+.redes-sociais img {
+    width: 25px;
 }
 
 .hero {
@@ -77,9 +96,9 @@ article {
 h1 {
     position: absolute;
     top: 20px;
-    width: 50px;
+    left: 200px;
+    width: 500px;
     text-align: center;
-    opacity: 0.7;
     background-color: var(--cor-destaque1);
     color: #fff;
     clear: right
@@ -88,11 +107,8 @@ h1 {
 .hero article {
     display: flex;
     position: absolute;
-
+    left: 50px;
     bottom: 15px;
-    left: 0;
-    right: 0;
-    opacity: 0.8;
     background-color: var(--cor-destaque2);
 }
 
@@ -103,6 +119,26 @@ h1 {
 }
 
 footer {
+    display: flex;
     background-color: var(--cor-secundaria);
     color: #fff;
+}
+
+.aventuras {
+    display: grid;
+    grid-template-rows: 2;
+    grid-template-columns: 5;
+    gap: 1rem;
+}
+
+.aventuras img {
+    max-width: 100%;
+}
+
+.aventuras h2 {
+    grid-column: 1/6;
+}
+
+.aventuras figure {
+    grid-row: 2/3;
 }
