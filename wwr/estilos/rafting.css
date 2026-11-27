@@ -5,7 +5,7 @@
 
     --cor-destaque1: #2c3e2c;
 
-    --cor-destaque2: #42cd6c;
+    --cor-destaque2: #E3F8E9;
 
     --fonte-titulo: "Times New Roman", Times, Arial;
 
@@ -34,17 +34,27 @@ header {
     position: sticky;
     top: 0;
     z-index: 1;
-    background-color: green;
+    background-color: #004D00;
 }
 
 header img {
     width: 100px;
 }
 
-#nav_list {
+#nav-list {
     display: flex;
     list-style: none;
     gap: 45px;
+}
+
+#nav-list a {
+    text-decoration: none;
+    color: white;
+}
+
+#nav-list a:hover {
+    color: rgb(0, 0, 0);
+    transition: 0.3s color;
 }
 
 main,
@@ -93,7 +103,7 @@ article {
     margin: 0 0 15px 15px;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     left: 200px;
@@ -126,8 +136,6 @@ footer {
 
 .aventuras {
     display: grid;
-    grid-template-rows: 2;
-    grid-template-columns: 5;
     gap: 1rem;
 }
 
