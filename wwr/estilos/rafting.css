@@ -26,7 +26,6 @@ body {
 
 header {
     display: grid;
-    grid-template-columns: 100px 600px;
     justify-content: center;
     align-items: center;
     width: 100%;
@@ -35,6 +34,14 @@ header {
     top: 0;
     z-index: 1;
     background-color: #004D00;
+}
+
+header img {
+    grid-column: 1/2;
+}
+
+header nav {
+    grid-column: 2/3;
 }
 
 header img {
